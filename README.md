@@ -15,10 +15,32 @@ A multimedia company that offers web design, graphic design, and social media ma
 
 The cybersecurity team found that a malicious actor sent a flood of ICMP pings through a firewall that had not been configured to limit or filter ICMP traffic. The incident management team responded by blocking incoming ICMP packets, taking non-critical network services offline, and restoring critical services.
 
-| # | Control | Purpose |
+| No. | Control | Purpose |
 |---|---------|---------|
 | 1 | Firewall rule limiting the rate of incoming ICMP packets | Stops floods from overwhelming the network |
 | 2 | Source IP address verification on the firewall | Catches spoofed IP addresses on incoming ICMP packets |
 | 3 | Network monitoring software | Detects abnormal traffic patterns |
 | 4 | IDS/IPS system | Filters ICMP traffic with suspicious characteristics |
+
+---
+
+## 🔍 Identify
+
+- **Attack type:** ICMP flood (ping flood), a form of DoS attack. These attacks often use spoofed source IP addresses to hide the attacker.
+- **Vulnerability exploited:** The firewall had no rules limiting or filtering incoming ICMP traffic.
+- **Systems affected:** The internal network, including the firewall, routers, and switches, and every service that depends on network availability.
+- **Business impact:** Two hours of lost network availability, which interrupted staff work and delayed services to small-business clients.
+- **Ongoing identification activities:**
+  - Audit firewall and network device configurations on a regular schedule
+  - Maintain an inventory of network assets and exposed services
+  - Run periodic risk assessments to find gaps before attackers do
+
+## 🔒 Protect
+
+- Rate-limit incoming ICMP packets on the firewall
+- Enable source IP address verification to drop spoofed packets
+- Establish a firewall configuration baseline and review it regularly
+- Apply the principle of least privilege to firewall and network administrator access
+- Use a documented change-management process for all firewall rule changes
+- Train employees on security procedures and how to report suspicious activity
 
