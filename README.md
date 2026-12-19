@@ -8,3 +8,9 @@
 **Skills demonstrated:** Incident analysis, network security, firewall configuration, IDS/IPS, traffic monitoring, incident response planning
 
 ---
+
+## Summary
+
+A multimedia company that offers web design, graphic design, and social media marketing to small businesses experienced a DoS attack that disrupted its internal network for two hours. Network services stopped responding because of a flood of incoming ICMP packets, and normal internal traffic could not reach network resources.
+
+The cybersecurity team found that a malicious actor sent a flood of ICMP pings through a firewall that had not been configured to limit or filter ICMP traffic. The incident management team responded by blocking incoming ICMP packets, taking non-critical network services offline, and restoring critical services.
