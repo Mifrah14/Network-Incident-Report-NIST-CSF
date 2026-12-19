@@ -44,3 +44,34 @@ The cybersecurity team found that a malicious actor sent a flood of ICMP pings t
 - Use a documented change-management process for all firewall rule changes
 - Train employees on security procedures and how to report suspicious activity
 
+## 🚨 Detect
+
+- Use network monitoring software to flag abnormal traffic, such as sudden spikes in ICMP packets
+- Use the IDS/IPS to identify and filter suspicious ICMP traffic
+- Centralize firewall, router, and IDS/IPS logs for review (for example, in a SIEM)
+- Set alerts for traffic from untrusted IP addresses and for unusual user account activity
+- Track authorized versus unauthorized users and devices on the network
+
+## 🛠️ Respond
+
+- **Contain:** Block the offending ICMP traffic and isolate affected network segments and devices.
+- **Neutralize:** Update firewall rules, block malicious source IPs, and confirm traffic has returned to normal.
+- **Analyze:** Review firewall, IDS/IPS, and network logs to establish the timeline, attack source, and entry point.
+- **Improve:** Maintain an incident response playbook with defined roles and communication channels, and hold a post-incident review to update procedures.
+
+## ♻️ Recover
+
+- Restore critical services first, then bring non-critical services back once traffic is confirmed normal
+- Keep backups of firewall and network device configurations so they can be restored quickly
+- Maintain a documented recovery plan with service priorities and target recovery times
+- For future large-scale DoS attacks, work with the ISP to filter traffic upstream and consider a DoS protection service
+- Record lessons learned and update security policies afterward
+
+---
+
+## 💭 Reflection
+
+This incident showed me how a single misconfigured perimeter device can take down an entire network. Layered defenses (firewall rules, IP verification, monitoring, and IDS/IPS) mean one control failing does not lead to a full outage. Organizing the analysis with the NIST CSF made it easier to see that prevention, detection, response, and recovery all need a plan before an incident happens, not after.
+
+*This report is based on a course scenario and is not about a real organization.*
+
